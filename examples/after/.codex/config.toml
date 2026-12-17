@@ -1,0 +1,5 @@
+[mcp_servers.notes]
+command = "fictional-notes-tool"
+
+[mcp_servers.sample]
+url = "http://example.invalid/mcp"

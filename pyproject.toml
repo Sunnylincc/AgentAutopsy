@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentautopsy"
+version = "0.1.0"
+description = "Read-only inventory and timeline of local AI agent artifacts"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "AgentAutopsy contributors"}]
+keywords = ["agent-skills", "security", "privacy", "forensics"]
+dependencies = []
+
+[project.scripts]
+agentautopsy = "agentautopsy.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Sunnylincc/AgentAutopsy"
+
+[tool.setuptools]
+packages = ["agentautopsy"]
